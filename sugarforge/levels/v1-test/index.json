@@ -33,22 +33,22 @@
     },
     {
       "id": 7,
-      "sha256": "7dada495037da086604549d36722dd3490d53cebc3e96c57bd221eec929f4052",
+      "sha256": "000812b0f35ac1fc0f9dca84b1003ccba153c843d87211a671f7a58d0e7bfc31",
       "minClient": 2
     },
     {
       "id": 8,
-      "sha256": "d18ded9e0b3bc0c0a9c4efeff9a77dcb096a340b56d7445564e46619d32b48c4",
+      "sha256": "4b6fe7bb15c3c1ed11377892b6e45d90461961be683c49046c6e564ad454c4a9",
       "minClient": 2
     },
     {
       "id": 9,
-      "sha256": "745b788cfc73208bde9ea2e4731868bd57fa1d1af5035a44b583fccf6d65140a",
+      "sha256": "e7937932bc2b254f6cc7d44e4a0f9c320ec5419237d633a81d5ac349313be678",
       "minClient": 2
     },
     {
       "id": 10,
-      "sha256": "140128deb6a06b770e454d62002f7b2119f3688ef2358a9a6e4466dcc6a8b53d",
+      "sha256": "f28663e73aeafbef054c90a0088f459081a3b78c3353610edea641346af14a54",
       "minClient": 2
     },
     {
