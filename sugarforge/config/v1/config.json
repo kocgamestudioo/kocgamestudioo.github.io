@@ -3,6 +3,9 @@
     "rewardWithoutAd": false,
     "rewardedAdCoins": 50,
     "mapRewardedAdsPerDay": 3,
+    "forgeMaxPerLevel": 2,
     "notificationEarliestHour": 0,
-    "notificationLatestHour": 23
+    "notificationLatestHour": 23,
+    "levelHelpFromLevel": 2,
+    "forceUpdateBelowVersionCode": 2
 }
