@@ -4,5 +4,6 @@
     "rewardedAdCoins": 50,
     "mapRewardedAdsPerDay": 3,
     "notificationEarliestHour": 0,
-    "notificationLatestHour": 23
+    "notificationLatestHour": 23,
+    "levelHelpFromLevel": 2
 }
