@@ -6,5 +6,6 @@
     "forgeMaxPerLevel": 2,
     "notificationEarliestHour": 0,
     "notificationLatestHour": 23,
-    "levelHelpFromLevel": 2
+    "levelHelpFromLevel": 2,
+    "forceUpdateBelowVersionCode": 2
 }
