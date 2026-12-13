@@ -52,6 +52,11 @@
       "minClient": 2
     },
     {
+      "id": 11,
+      "sha256": "5af3a8be49b33baba09b8e313b5fc0bd3a12c580658a6f48ac9c9eca18a37319",
+      "minClient": 2
+    },
+    {
       "id": 91,
       "sha256": "bd030b335286ae30f065f00c2f2b34292d1713f5dec4c764833838ef37b19d72",
       "minClient": 2
