@@ -23,7 +23,7 @@
     },
     {
       "id": 5,
-      "sha256": "d8862677ac0643b56ab5e9334a1bfc00daa847f02db5fc84e1b90e7222c57180",
+      "sha256": "11cb63fe8739d86bd76327ef47bcd96e5cc299b4de9e9c15a2b6f734afb84e5b",
       "minClient": 2
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "id": 10,
-      "sha256": "ca09fc18cfbcbf990d5ffd89d43041f1221d9d1204b996972fb44fdbf82f5e91",
+      "sha256": "4d217e55eeada1f812481fc3d4a1ef783c19ff5390c845439a217d857c7b53ab",
       "minClient": 2
     },
     {
