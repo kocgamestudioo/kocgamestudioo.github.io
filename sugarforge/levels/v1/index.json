@@ -8,17 +8,17 @@
     },
     {
       "id": 2,
-      "sha256": "f2463caa59274733ce36bd03520279631b503be5a665d780470e8ca12f625efd",
+      "sha256": "b6db9c1edf82cca8da0028fc37eb8538205b5070f82ee9526a66ab89ae527fac",
       "minClient": 2
     },
     {
       "id": 3,
-      "sha256": "cfd13de62ada2b94d2ffbe2c83e20451585f1238e80df359c1c19c255295632c",
+      "sha256": "949a49d392aab05a4eae019b0ddda73f69a8e4933ff6c93812fa215d078d8120",
       "minClient": 2
     },
     {
       "id": 4,
-      "sha256": "43bc2d3a36b3f2795fa42f1bb519351be49fd972f60b2a4d8b0dc65b81d9e574",
+      "sha256": "748986c19fa728629e07bee67c2afc1500b50649fdfa584e1e947c8d939a8a59",
       "minClient": 2
     },
     {
