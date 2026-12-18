@@ -7,5 +7,5 @@
     "notificationEarliestHour": 0,
     "notificationLatestHour": 23,
     "levelHelpFromLevel": 2,
-    "forceUpdateBelowVersionCode": 2
+    "forceUpdateBelowVersionCode": 8
 }
