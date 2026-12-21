@@ -409,7 +409,7 @@
         }
     ],
     "limitType": "Moves",
-    "limit": 26,
+    "limit": 28,
     "difficulty": "Hard",
     "goals": [
         {
@@ -439,9 +439,9 @@
         "Red",
         "Yellow"
     ],
-    "score1": 2500,
-    "score2": 5700,
-    "score3": 6700,
+    "score1": 2700,
+    "score2": 6300,
+    "score3": 7100,
     "awardSpecialCandies": true,
     "awardedSpecialCandyType": "Striped",
     "collectableChance": 0,
